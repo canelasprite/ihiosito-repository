@@ -1,0 +1,2 @@
+# ihiosito-repository
+nose
